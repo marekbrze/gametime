@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-23T14:57:11.951Z",
+  "generatedAt": "2026-11-28T13:16:49.292Z",
   "source": "espn-hidden-api+openf1",
   "window": {
-    "from": "2026-11-16T14:57:11.951Z",
-    "to": "2026-12-07T14:57:11.951Z"
+    "from": "2026-11-21T13:16:49.292Z",
+    "to": "2026-12-12T13:16:49.292Z"
   },
   "catalog": {
     "sports": [
@@ -13210,14 +13210,6 @@
       ]
     },
     {
-      "id": "f1-11413",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-11-20T00:30:00.000Z",
-      "title": "Las Vegas Grand Prix — Practice 1",
-      "sessionType": "practice"
-    },
-    {
       "id": "espn-nhl-401892748",
       "sportId": "hockey",
       "leagueId": "nhl",
@@ -13288,14 +13280,6 @@
       ]
     },
     {
-      "id": "f1-11414",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-11-20T04:00:00.000Z",
-      "title": "Las Vegas Grand Prix — Practice 2",
-      "sessionType": "practice"
-    },
-    {
       "id": "espn-bundesliga-401884736",
       "sportId": "soccer",
       "leagueId": "bundesliga",
@@ -13304,22 +13288,6 @@
         "espn-bundesliga-132",
         "espn-bundesliga-122"
       ]
-    },
-    {
-      "id": "f1-11415",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-11-21T00:30:00.000Z",
-      "title": "Las Vegas Grand Prix — Practice 3",
-      "sessionType": "practice"
-    },
-    {
-      "id": "f1-11416",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-11-21T04:00:00.000Z",
-      "title": "Las Vegas Grand Prix — Qualifying",
-      "sessionType": "qualifying"
     },
     {
       "id": "espn-serie-a-401874981",
