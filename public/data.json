@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T13:16:49.292Z",
+  "generatedAt": "2026-11-29T13:34:29.305Z",
   "source": "espn-hidden-api+openf1",
   "window": {
-    "from": "2026-11-21T13:16:49.292Z",
-    "to": "2026-12-12T13:16:49.292Z"
+    "from": "2026-11-22T13:34:29.305Z",
+    "to": "2026-12-13T13:34:29.305Z"
   },
   "catalog": {
     "sports": [
@@ -13628,14 +13628,6 @@
         "espn-nhl-18",
         "espn-nhl-124292"
       ]
-    },
-    {
-      "id": "f1-11420",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-11-22T04:00:00.000Z",
-      "title": "Las Vegas Grand Prix — Race",
-      "sessionType": "race"
     },
     {
       "id": "espn-serie-a-401874960",
