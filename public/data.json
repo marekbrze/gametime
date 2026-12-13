@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T19:51:12.855Z",
+  "generatedAt": "2026-12-13T19:16:13.680Z",
   "source": "espn-hidden-api+openf1",
   "window": {
-    "from": "2026-12-05T19:51:12.855Z",
-    "to": "2026-12-26T19:51:12.855Z"
+    "from": "2026-12-06T19:16:13.680Z",
+    "to": "2026-12-27T19:16:13.680Z"
   },
   "catalog": {
     "sports": [
@@ -16198,14 +16198,6 @@
         "espn-nhl-22",
         "espn-nhl-9"
       ]
-    },
-    {
-      "id": "f1-11436",
-      "sportId": "motorsport",
-      "leagueId": "f1",
-      "startUtc": "2026-12-06T13:00:00.000Z",
-      "title": "Abu Dhabi Grand Prix — Race",
-      "sessionType": "race"
     },
     {
       "id": "espn-nfl-401873095",
