@@ -8,7 +8,7 @@ import { fetchEspnLeague } from './lib/espn';
 import { fetchF1League } from './lib/openf1';
 
 /**
- * data-pipeline entrypoint (`npm run pipeline`, GitHub Action na cronie — ADR-0007).
+ * data-pipeline entrypoint (`pnpm run pipeline`, GitHub Action na cronie — ADR-0007).
  * Fetch → normalizacja → `public/data.json` (DataSnapshot, ADR-0009).
  * Okna per liga: ligi ESPN = pełny sezon (ADR-0019), F1 = −7d/+14d (ADR-0008);
  * `window` snapshota to unia okien lig (min from / max to).

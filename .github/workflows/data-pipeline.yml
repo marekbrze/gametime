@@ -27,15 +27,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: pnpm/action-setup@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
+          cache: pnpm
 
-      - run: npm ci
+      - run: pnpm install --frozen-lockfile
 
       # Fail-soft per liga; exit 1 (i brak commitu) tylko przy totalnym padzie
-      - run: npm run pipeline
+      - run: pnpm run pipeline
 
       - name: Commit refreshed data
         id: commit
