@@ -28,7 +28,7 @@ Wynik `proto-detail`. Infrastruktura — moduł bez ekranów i akcji użytkownik
 8. Push triggeruje deploy → świeże dane na Pages
 
 ### Manual refresh (dev)
-1. Deweloper odpala `npm run pipeline`
+1. Deweloper odpala `pnpm run pipeline`
 2. Ten sam skrypt pisze `public/data.json` lokalnie; Vite dev server serwuje go od następnego requestu
 3. Konsola raportuje per ligę: liczbę wydarzeń / błąd / „off-season (0 events)"
 
@@ -79,7 +79,7 @@ Sortowanie: `startUtc`, potem `id` — deterministyczne diffy w historii commit�
 
 Moduł nie ma UI. Powierzchnie, które „widzi" deweloper:
 
-- **`npm run pipeline` (konsola)**: per-linia per liga — `[nhl] 42 events` / `[nba] off-season (0 events)` / `[serie-a] FAILED: 503 (kept previous)`; na końcu summary: liczba wydarzeń, rozmiar pliku, `window`
+- **`pnpm run pipeline` (konsola)**: per-linia per liga — `[nhl] 42 events` / `[nba] off-season (0 events)` / `[serie-a] FAILED: 503 (kept previous)`; na końcu summary: liczba wydarzeń, rozmiar pliku, `window`
 - **GitHub Action `data-pipeline` (run log)**: to samo + krok commit (`skipped: no changes` / sha); czerwony run = wyłącznie totalny pad
 
 ## Actions
@@ -88,7 +88,7 @@ Moduł nie ma akcji użytkownika (rola: brak — CI). Akcje deweloperskie:
 
 | Action | Description | Entity | Notes |
 |--------|-------------|--------|-------|
-| Run pipeline manually | `npm run pipeline` pisze `public/data.json` lokalnie | `DataSnapshot` | ten sam entrypoint co Action |
+| Run pipeline manually | `pnpm run pipeline` pisze `public/data.json` lokalnie | `DataSnapshot` | ten sam entrypoint co Action |
 | Trigger pipeline manually | `workflow_dispatch` w UI GitHuba | `DataSnapshot` | bez czekania na cron |
 
 ## Edge Cases
